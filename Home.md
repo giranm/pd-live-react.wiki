@@ -38,9 +38,9 @@ This repository hosts the source code for PagerDuty Live, a single page applicat
 - [x] 429 (rate throttling) issues when requests notes for each incident (from large incident query above)
 - [x] Empty Incident component rendered before table (for non-empty incidents list)
 - [x] "Fetching notes" displayed when new incidents are added to the table (i.e. notes have not been fetched)
-- [ ] Selected incidents which disappear post-action keeps state (e.g. enablePostActions remains true)
-- [ ] External system sync (post-action) button (e.g. disabled correctly, but enabled on incident reselect due to incident store not refreshed)
-- [ ] Resolved incidents still appear in the table after a period (most likely memoization of react-table)
+- [x] Selected incidents which disappear post-action keeps state (e.g. enablePostActions remains true)
+- [x] External system sync (post-action) button (e.g. disabled correctly, but enabled on incident reselect due to incident store not refreshed)
+- [x] Resolved incidents still appear in the table after a period (most likely memoization of react-table) (think this is resolved with fixing log entries clearing)
 - [x] Updating column order reverts to width defined under `src/util/incident-table-column.js`
 - [ ] Updating columns may occasionally reset back to `minWidth`
 - [x] `state.querySettings.incidentPriority` resets on render, thereby losing persisted data
