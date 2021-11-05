@@ -52,9 +52,11 @@ This repository hosts the source code for PagerDuty Live, a single page applicat
 
 
 ### Beta (H1 2023)
+- [ ] Incident Details Modal (e.g. alerts, related incidents, etc)
 - [ ] Dark Mode via Theme Provider
 - [ ] i18n Support
 - [ ] Status / Stakeholder Updates
 - [ ] Rundeck Actions
 - [ ] Markdown Notes
-- [ ] Save and load pre-configured settings
+- [ ] Animated Rows (e.g. render updates)
+- [ ] Save and load pre-configured settings (e.g. bounce local cache to disk or remote storage)
