@@ -45,6 +45,7 @@ This repository hosts the source code for PagerDuty Live, a single page applicat
 - [ ] Updating columns may occasionally reset back to `minWidth`
 - [x] `state.querySettings.incidentPriority` resets on render, thereby losing persisted data
 - [ ] `react-select` within query settings does not render existing selections when not in view (needs re-rendering via hook)
+- [ ] Local cache clearing/purging does not clear out `state.incidentTable`
 
 
 ### Beta (H1 2023)
