@@ -24,14 +24,15 @@ This repository hosts the source code for PagerDuty Live, a single page applicat
 - [x] Formatting of cells (e.g. locale date format, status, etc)
 - [x] Add loading modal when fetching data from `/incidents` endpoint
 - [x] Infinite scrolling using `react-window`
-- [x] Store settings using session data: Global search, query settings, and table settings.
+- [x] Store settings using session data: Global search, query settings, and table settings
+- [ ] "Terms & Conditions" to indicate this is NOT an officially supported product
 
 ##### Code
 
 - [x] Linting + Formatting (via `prettier-eslint`)
 - [x] PagerDuty Themeing
 - [ ] Tests (including suitable framework)
-- [ ] Deployment/Bundling Steps
+- [x] Deployment/Bundling Steps (GitHub Pages)
 
 ##### Bugs (Known)
 
