@@ -13,21 +13,14 @@ This repository hosts the source code for PagerDuty Live, an open-source, single
 
 ##### Functionality
 
-- [x] OAuth2 Login
-- [x] Escalate Incident
-- [x] Reassign Incident
-- [x] Add Responders to Incident
-- [x] Update Priority of Incident
-- [x] Custom snooze duration for Incident
-- [x] Merge Incidents
-- [x] Run Action (including Custom Incident Actions, Webhooks, and Response Plays)
-- [x] Implement `react-table` (e.g. multisort, resizeable columns, selectable rows, etc)
-- [x] Global Search against incident data
-- [x] Formatting of cells (e.g. locale date format, status, etc)
-- [x] Add loading modal when fetching data from `/incidents` endpoint
-- [x] Infinite scrolling using `react-window`
-- [x] Store settings using session data: Global search, query settings, and table settings
-- [ ] "Terms & Conditions" to indicate this is NOT an officially supported product
+- [x] OAuth2 login
+- [x] `react-table` implementation: multisort, customizable columns, selectable rows, custom cell renderers, etc.
+- [x] `react-window` implementation for infinite scrolling (highly performant for large incident set)
+- [x] Global search with `Fuse.js` against incident data
+- [x] Query filters to limit incident data in view
+- [x] Manage Incidents: Acknowledge, Escalate, Reassign, Add Responders, Update Priority, Snooze, Merge, and Resolve.
+- [x] Run actions, including Custom Incident Actions, Webhooks, and Response Plays
+- [x] Local session storage using `redux-persist`
 
 ##### Code
 
@@ -35,6 +28,7 @@ This repository hosts the source code for PagerDuty Live, an open-source, single
 - [x] PagerDuty Themeing
 - [ ] Tests (including suitable framework)
 - [x] Deployment/Bundling Steps (GitHub Pages)
+- [ ] "Terms & Conditions" to indicate this is NOT an officially supported product
 
 ##### Bugs (Known)
 
@@ -51,6 +45,7 @@ This repository hosts the source code for PagerDuty Live, an open-source, single
 - [x] `state.querySettings.incidentPriority` resets on render, thereby losing persisted data
 - [ ] `react-select` within query settings does not render existing selections when not in view (needs re-rendering via hook)
 - [ ] Local cache clearing/purging does not clear out `state.incidentTable`
+- [ ] Resizing column will toggle on sort for that column (unintended)
 
 
 ### Beta (H1 2023)
