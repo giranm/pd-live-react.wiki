@@ -45,7 +45,7 @@ This repository hosts the source code for PagerDuty Live, an open-source, single
 - [x] `state.querySettings.incidentPriority` resets on render, thereby losing persisted data
 - [ ] `react-select` within query settings does not render existing selections when not in view (needs re-rendering via hook)
 - [ ] Local cache clearing/purging does not clear out `state.incidentTable`
-- [ ] Resizing column will toggle on sort for that column (unintended)
+- [x] Resizing column will toggle on sort for that column (unintended)
 
 
 ### Beta (H1 2023)
