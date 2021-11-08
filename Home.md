@@ -24,11 +24,11 @@ This repository hosts the source code for PagerDuty Live, an open-source, single
 
 ##### Code
 
+- [x] Disclaimer modal to indicate this is NOT an officially supported product (i.e. use at your own risk)
 - [x] Linting + Formatting (via `prettier-eslint`)
 - [x] PagerDuty Themeing
 - [ ] Tests (including suitable framework)
 - [x] Deployment/Bundling Steps (GitHub Pages)
-- [ ] "Terms & Conditions" to indicate this is NOT an officially supported product
 
 ##### Bugs (Known)
 
@@ -46,6 +46,7 @@ This repository hosts the source code for PagerDuty Live, an open-source, single
 - [ ] `react-select` within query settings does not render existing selections when not in view (needs re-rendering via hook)
 - [ ] Local cache clearing/purging does not clear out `state.incidentTable`
 - [x] Resizing column will toggle on sort for that column (unintended)
+- [ ] Multi-region OAuth not supported, which causes infinite loops in login
 
 
 ### Beta (H1 2023)
