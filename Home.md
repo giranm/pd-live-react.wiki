@@ -46,7 +46,7 @@ This repository hosts the source code for PagerDuty Live, an open-source, single
 - [ ] `react-select` within query settings does not render existing selections when not in view (needs re-rendering via hook)
 - [ ] Local cache clearing/purging does not clear out `state.incidentTable`
 - [x] Resizing column will toggle on sort for that column (unintended)
-- [ ] Multi-region OAuth not supported, which causes infinite loops in login
+- [x] Multi-region OAuth not supported, which causes infinite loops in login
 
 
 ### Beta (H1 2023)
