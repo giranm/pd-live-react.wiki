@@ -27,6 +27,7 @@ This repository hosts the source code for PagerDuty Live, an open-source, single
 - [x] Disclaimer modal to indicate this is NOT an officially supported product (i.e. use at your own risk)
 - [x] Linting + Formatting (via `prettier-eslint`)
 - [x] PagerDuty Themeing
+- [ ] Add prop-types (type checking) to components
 - [ ] Tests (including suitable framework)
 - [x] Environment variable overrides
 - [x] Deployment/Bundling Steps (GitHub Pages)
