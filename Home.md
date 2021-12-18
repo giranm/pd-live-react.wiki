@@ -30,7 +30,9 @@ This repository hosts the source code for PagerDuty Live, an open-source, single
 - [ ] Add prop-types (type checking) to components
 - [ ] Tests (including suitable framework)
 - [x] Environment variable overrides
+- [x] CI/CD pipeline (GitHub Actions)
 - [x] Deployment/Bundling Steps (GitHub Pages)
+
 
 ##### Bugs (Known)
 
