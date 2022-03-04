@@ -1,3 +1,9 @@
+# Note - 4th March 2022
+
+This wiki will be deprecated in favour of GitHub projects, which allow better tracking of roadmap items.
+
+***
+
 # PagerDuty Live
 This repository hosts the source code for PagerDuty Live, an open-source, single page application which enables organisations to manage their PagerDuty incidents in real-time through a unified console view.
 
@@ -27,8 +33,7 @@ This repository hosts the source code for PagerDuty Live, an open-source, single
 - [x] Disclaimer modal to indicate this is NOT an officially supported product (i.e. use at your own risk)
 - [x] Linting + Formatting (via `prettier-eslint`)
 - [x] PagerDuty Themeing
-- [ ] Add prop-types (type checking) to components
-- [ ] Tests (including suitable framework)
+- [x] Tests (including suitable framework)
 - [x] Environment variable overrides
 - [x] CI/CD pipeline (GitHub Actions)
 - [x] Deployment/Bundling Steps (GitHub Pages)
@@ -48,12 +53,13 @@ This repository hosts the source code for PagerDuty Live, an open-source, single
 - [ ] Updating columns may occasionally reset back to `minWidth`
 - [x] `state.querySettings.incidentPriority` resets on render, thereby losing persisted data
 - [ ] `react-select` within query settings does not render existing selections when not in view (needs re-rendering via hook)
-- [ ] Local cache clearing/purging does not clear out `state.incidentTable`
+- [x] Local cache clearing/purging does not clear out `state.incidentTable`
 - [x] Resizing column will toggle on sort for that column (unintended)
 - [x] Multi-region OAuth not supported, which causes infinite loops in login
 
 
 ### Beta (H1 2023)
+- [ ] Add prop-types (type checking) to components
 - [ ] Incident Details Modal (e.g. alerts, related incidents, etc)
 - [ ] Dark Mode via Theme Provider
 - [ ] i18n Support
