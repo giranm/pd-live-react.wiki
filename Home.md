@@ -1,6 +1,7 @@
-# Note - 4th March 2022
+# UPDATE: THIS WIKI IS DEPRECATED (7th March 2022)
 
-This wiki will be deprecated in favour of GitHub projects, which allow better tracking of roadmap items.
+This wiki is now deprecated in favour of GitHub projects, which allow better tracking of roadmap items.  
+Please use https://github.com/users/giranm/projects/1/views/1
 
 ***
 
